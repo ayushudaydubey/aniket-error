@@ -1,0 +1,2 @@
+// check the authwrapper 
+// quantity issue - when i am adding or removing in cart an empty array is being created in the backend and another issue is i have to refresh website by my own only then i is decreasing or increasing it's values.
